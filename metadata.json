@@ -1,0 +1,6 @@
+{
+  "name": "HydroLogic",
+  "description": "Sistem Monitoring Hidroponik Cerdas berbasis IoT dengan analisis sensor real-time, visualisasi grafik, dan rekomendasi Gemini AI Advisor.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
